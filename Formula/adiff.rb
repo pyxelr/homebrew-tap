@@ -1,8 +1,8 @@
 class Adiff < Formula
   desc "Review your coding agents' changes in tuicr and send comments back"
   homepage "https://github.com/pyxelr/adiff"
-  url "https://github.com/pyxelr/adiff/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "9b6d8170d998738556469fab976b95a577ae3ab398baf449d904a9dc19d64e8d"
+  url "https://github.com/pyxelr/adiff/archive/refs/tags/v0.1.5.tar.gz"
+  sha256 "fc491b802c7d3f390b39e91b8267ced3b8c86aa751390590c55754f40abb6e87"
   license "MIT"
   head "https://github.com/pyxelr/adiff.git", branch: "main"
 
